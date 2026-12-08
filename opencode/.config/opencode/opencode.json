@@ -341,5 +341,8 @@
         }
       }
     }
-  }
+  },
+  "plugins": [
+    "opencode-mobile-notifications"
+  ]
 }
