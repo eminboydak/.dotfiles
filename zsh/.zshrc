@@ -137,3 +137,12 @@ elif [ -s "$NVM_DIR/nvm.sh" ]; then
 elif [ -f /opt/homebrew/opt/nvm/nvm.sh ]; then
     source /opt/homebrew/opt/nvm/nvm.sh
 fi
+
+# Added by cua-driver-rs installer — see https://github.com/trycua/cua
+export PATH="/Users/emin/.local/bin:$PATH"
+
+# strix
+export PATH=/Users/emin/.strix/bin:$PATH
+
+# Coolify MCP for OpenCode — token sourced, never stored here
+export COOLIFY_MCP_TOKEN="$(sed -n 's/^COOLIFY_MCP_TOKEN=//p' "$HOME/.hermes/.env" 2>/dev/null)"
